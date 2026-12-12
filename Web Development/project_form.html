@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>University Registration Form</h1>
+    <pr>Please fill out the form below to register.</pr>
+    <hr>
+    <form>
+
+        <!---Personal info-->
+        <h2>Personal Details</h2>
+        <label for="fname">First Name:</label>
+        <input type="text" name="userfirstname" id="fname" placeholder="e.g.hemlata" required>
+        <br/><br/>
+        <label for="lname">Last Name:</label>
+        <input type="text" name="userlastname" id="lname" placeholder="e.g.Kumari" required>
+        <br/><br/>
+        <label for="DOB">Date of Birth:</label>
+        <input type="date" name="userDOB"id="DOB" required>
+        <br/><br/>
+
+        <label>Gender:</label>
+        <br/><br/>
+        <input type="radio" name="gender"id="male"value="male" >
+        <label for="male">Male</label>
+        <br/><br/>
+        <input type="radio" name="gender"id="female"value="female">
+        <label for="female">Female</label>
+        <br/><br/>
+        <input type="radio" name="gender"id="other"value="other">
+        <label for="Other">Other</label>
+        <br/><br/>
+
+        <label>Upload Your Photo:</label>
+        <br/><br/>
+        <input type="file" name="file" placeholder="Choose File">
+        <br/><br/>
+
+        <hr>
+
+
+        <!---Contact info-->
+        <h2>Contact Information</h2>
+        <label for="email">Email Address:</label>
+        <input type="email" name="userEmail" id="email" placeholder="you@example.com" required>
+        <br/><br/>
+        <label for="Phone">Phone Number:</label>
+        <input type="number" name="userPhoneNumber" id="Phone" placeholder="eg.,91xxxxxxxx" required>
+        <br/><br/>
+        <label for="mailAddress">Mailing Address:</label>
+        <br/><br/>
+        <textarea name="mailAddress" id="mailAddress" rows="6" cols="14" placeholder="Street Address,City,State,ZIP Code" ></textarea>
+
+
+        <hr>
+
+        <!---Academic info-->
+        <h2>Academic Information</h2>
+
+        <label for="Course">Select Your Course:</label>
+        <select name="Course" id="Course">
+            <option value="" disabled selected>-- Choose a course --</option>
+            <option value="CSE">CSE</option>
+            <option value="CSE-AI">CSE-AI</option>
+            <option value="IT">IT</option>
+            <option value="AI/ML">AI/ML</option>
+            <option value="Other">Other</option>
+        </select>
+        <br/><br/>
+        <label for="Interest">Extracurricular Interests:</label>
+
+        <br/><br/>
+        <label for="sports">Sports</label>
+        <input  type ="checkbox" name="Sports" id="sports" value="Sports">
+        <br/> <br/>
+
+        <label for="Music&Arts">Music & Arts</label>
+        <input  type ="checkbox" name="Music&Arts" id="Music&Arts" value="Music&Arts">
+        <br/> <br/>
+
+        <label for="TechClubs">Technology Clubs</label>
+        <input  type ="checkbox" name="TechClubs" id="TechClubs" value="TechClubs">
+        <br/> <br/>
+
+        <label for="Volunteering">Volunteering</label>
+        <input  type ="checkbox" name="volunteering" id="volunteering" value="volunteering">
+
+        <hr>
+
+        <!---Personal info-->
+        <h2>Create Your Account</h2>
+        <label for="createPassword">Create a Password:</label>
+        <input type="password" name="createPassword" id="createPassword" required>
+        <br/><br/>
+
+        <label for="Question">Security Question:</label>
+        <select name="Question" id="Question">
+            <option value="First Pet">What was your first pet's name?</option>
+            <option value="First School">What was your first school name?</option>
+            <option value="movie">Favorite movie</option>
+            <option value="book">Favorite book</option>
+        </select>
+
+        <br/><br/>
+        <label for="Answer">Security Answer:</label>
+        <input type="text" name="Answer" id="Answer">
+
+        <br/><br/>
+        <input  type ="checkbox" name="term" id="term">
+        <label for="term">I agree to the Terms and Conditions.</label>
+
+        <hr>
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
